@@ -52,7 +52,6 @@
 
 ## 📫 Contact Me
 
-* 💬 Discord: **3amk_soul**
 * 📧 Email: **[3amkkkk@atomicmail.io](mailto:3amkkkk@atomicmail.io)**
 * 🌍 GitHub: **[https://github.com/3amkkkk](https://github.com/3amkkkk)**
 
