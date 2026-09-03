@@ -2,29 +2,24 @@
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving\&color=0:00c6ff,100:0072ff\&height=250\&section=header\&text=Minecraft%20%7C%20Java%20Developer\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)
 
-<p align="center">
-  <b>Minecraft Plugin Developer • Java Developer • Systems Builder</b>
-</p>
-
-<p align="center">
-  I build reliable, optimized, and scalable software with a focus on Minecraft development and Java.
-</p>
-
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a **Minecraft & Java Developer** focused on creating high-quality software and server-side systems.
+I'm a **Minecraft & Java Developer** focused on building reliable, efficient, and scalable software.
 
-My main passion is developing **Minecraft plugins** that are performant, maintainable, configurable, and enjoyable to use. I enjoy turning ideas into complete systems while keeping the underlying code clean and efficient.
+My primary focus is **Minecraft server development and Java**, where I design and develop plugins, backend systems, and custom server solutions. I enjoy taking an idea and turning it into a complete, well-structured system that is built with performance and long-term maintainability in mind.
+
+I develop because I enjoy **solving problems, building systems, and continuously improving my technical skills**. Development allows me to combine creativity with logical thinking and create solutions that can be used in real-world environments.
 
 ### What I care about
 
-* ⚡ **Performance** — efficient and optimized code
-* 🧹 **Clean Code** — readable and maintainable architecture
-* 🔧 **Reliability** — stable systems designed to handle real-world usage
-* ⚙️ **Configurability** — flexible solutions that can be adapted easily
-* 📈 **Scalability** — systems built with future growth in mind
+* ⚡ **Performance** — Writing efficient code and optimizing resource usage
+* 🧹 **Clean Code** — Keeping projects structured, readable, and maintainable
+* 🔧 **Reliability** — Building stable software that works consistently
+* ⚙️ **Flexibility** — Creating configurable systems that can adapt to different environments
+* 📈 **Scalability** — Designing software with future growth in mind
+* 🔒 **Quality** — Paying attention to both functionality and implementation
 
 ---
 
@@ -32,7 +27,7 @@ My main passion is developing **Minecraft plugins** that are performant, maintai
 
 ### Languages
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -42,7 +37,7 @@ My main passion is developing **Minecraft plugins** that are performant, maintai
 
 ### Minecraft Development
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" />
   <img src="https://img.shields.io/badge/Paper-222222?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Spigot-ED8B00?style=for-the-badge" />
@@ -50,7 +45,7 @@ My main passion is developing **Minecraft plugins** that are performant, maintai
 
 ### Tools & Workflow
 
-<p>
+<p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
@@ -63,27 +58,55 @@ My main passion is developing **Minecraft plugins** that are performant, maintai
 
 ### 🎮 Minecraft Plugins
 
-I develop custom systems for Minecraft servers, including:
+I primarily develop software for Minecraft servers, with a focus on custom functionality and server infrastructure.
 
-* 💰 Economy & progression systems
+My work includes:
+
+* 💰 Economy and progression systems
 * 🧩 Custom gameplay mechanics
-* 🎯 Mini-games & interactive features
-* 🛡️ Administration & moderation tools
-* 🔐 Permissions & command systems
+* 🎯 Mini-games and interactive systems
+* 🛡️ Administration and moderation tools
+* 🔐 Permissions and command systems
 * ⚙️ Configuration-driven features
-* 📊 Server utilities & management systems
+* 📊 Server utilities and management systems
+* ⚡ Performance-focused server solutions
 
 ### ☕ Java Development
 
-Outside of Minecraft, I work on Java projects involving:
+Java is my primary programming language and the foundation of most of my development work.
+
+I use Java for:
 
 * Object-Oriented Programming
-* Backend logic
+* Backend systems
+* Minecraft plugins
 * Utility libraries
 * API integrations
-* Modular architecture
+* Modular applications
 * Performance optimization
-* Maintainable and scalable systems
+* Scalable software architecture
+
+### 🌐 Web Development
+
+I also work with web technologies when a project requires a website, dashboard, interface, or supporting web application.
+
+I use:
+
+* **HTML** for structure
+* **CSS** for layout and design
+* **JavaScript** for functionality and interaction
+
+---
+
+## 🏢 ServerIntel
+
+### Founder & Owner
+
+I'm the **founder and owner of ServerIntel**, a project focused on Minecraft server technology and related services.
+
+ServerIntel is currently undergoing development and improvements, with a **relaunch planned soon**.
+
+More information will be available when ServerIntel officially reopens.
 
 ---
 
@@ -91,8 +114,9 @@ Outside of Minecraft, I work on Java projects involving:
 
 > 🚧 More projects coming soon.
 
-I'm continuously working on new projects and improving existing ones.
-Check out my repositories to see what I'm currently building.
+I'm continuously working on new projects, improving existing systems, and exploring new technologies.
+
+Check out my repositories to see what I'm currently developing.
 
 ---
 
@@ -105,23 +129,14 @@ Check out my repositories to see what I'm currently building.
 
 ---
 
-## 📫 Contact
-
-<p>
-  📧 <b>Email:</b> 3amkkkk@atomicmail.io<br>
-  🌍 <b>GitHub:</b> <a href="https://github.com/3amkkkk">github.com/3amkkkk</a>
-</p>
-
----
-
 ## 💡 Developer Philosophy
 
-> **"Build it clean. Make it reliable. Keep improving."**
+> **"Build with purpose. Write clean code. Keep improving."**
 
 ---
 
-<p align="center">
-  ⭐ If you find my projects useful, consider giving them a star!
-</p>
-
 ![Footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0072ff,100:00c6ff\&height=120\&section=footer)
+
+<p align="center">
+  ⭐ If you find my projects useful, consider starring my repositories.
+</p>
