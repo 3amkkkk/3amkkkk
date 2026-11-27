@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:b8860b&height=400&section=header&text=3amkkkk&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Minecraft%20%26%20Java%20Developer&descSize=30&descColor=f5c542&descAlignY=60&animation=twinkling" alt="Banner" />
+# 👋 Hi, I'm 3amkkkk
+
+### Minecraft · Java · Discord Bots · Private Hosting
 
 <a href="https://github.com/3amkkkk">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=520&lines=Building+Minecraft+plugins+%E2%9A%A1;Writing+clean+Java+%E2%98%95;Founder+of+ServerIntel+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=620&lines=Building+Minecraft+plugins+%E2%9A%A1;Creating+custom+Discord+bots+%F0%9F%A4%96;Writing+clean+Java+%E2%98%95;Founder+of+ServerIntel+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,9 +19,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Minecraft & Java developer** who builds reliable, efficient and scalable software. My main focus is **Minecraft server development**: plugins, backend systems and custom server solutions, designed for performance and long-term maintainability.
+I'm a **Minecraft & Java developer** who builds reliable, efficient and scalable software. I design and develop **Minecraft plugins, Discord bots, backend systems and custom server solutions**, always with performance and long-term maintainability in mind.
 
-I enjoy solving problems, building complete systems and constantly sharpening my skills.
+I develop because I enjoy solving problems, building complete systems from an idea to a finished product, and constantly improving my technical skills. It lets me combine creativity with logical thinking to make solutions that work in real-world environments.
 
 <table>
   <tr>
@@ -40,13 +42,14 @@ I enjoy solving problems, building complete systems and constantly sharpening my
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,maven,intellij,git,github,html,css,js,py&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,maven,intellij,git,github,html,css,js,py,discord&theme=dark" alt="Tech stack" />
 
 <br/><br/>
 
 ![Paper](https://img.shields.io/badge/Paper-222222?style=for-the-badge&logo=papermc&logoColor=white)
 ![Spigot](https://img.shields.io/badge/Spigot-ED8B00?style=for-the-badge)
 ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord_Bots-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 </div>
 
@@ -54,53 +57,69 @@ I enjoy solving problems, building complete systems and constantly sharpening my
 
 ## 🚀 What I Build
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-
 ### 🎮 Minecraft Plugins
+
+I develop software for Minecraft servers with a focus on custom functionality and server infrastructure.
+
 - 💰 Economy & progression systems
 - 🧩 Custom gameplay mechanics
 - 🎯 Mini-games & interactive systems
 - 🛡️ Administration & moderation tools
 - 🔐 Permissions & command systems
 - ⚙️ Configuration-driven features
-- 📊 Server utilities & management
+- 📊 Server utilities & management systems
+- ⚡ Performance-focused server solutions
 
-  </td>
-  <td valign="top" width="50%">
+### 🤖 Discord Bots
+
+I create custom Discord bots that help communities run smoothly, from small servers to larger projects.
+
+- 🛡️ Moderation & auto-moderation tools
+- 🎫 Ticket and support systems
+- ⚙️ Fully configurable commands and settings
+- 🎮 Minecraft ↔ Discord integrations (status, linking, notifications)
+- 📢 Announcements, logging and automation
+- 🧩 Custom features built around the needs of each community
 
 ### ☕ Java Development
+
+Java is my primary language and the foundation of most of my work.
+
 - Object-oriented programming
-- Backend systems
-- Utility libraries
+- Backend systems & utility libraries
 - API integrations
 - Modular applications
-- Performance optimization
-- Scalable architecture
+- Performance optimization & scalable architecture
 
 ### 🌐 Web Development
-- **HTML**: structure
-- **CSS**: layout & design
-- **JavaScript**: interaction
 
-  </td>
-  </tr>
-</table>
+For projects that need a website, dashboard or supporting interface, I use **HTML** for structure, **CSS** for layout and design, and **JavaScript** for functionality and interaction.
 
 ---
 
 ## 🏢 ServerIntel
 
-> **Founder & Owner**: a project focused on Minecraft server technology and related services.
->
-> 🔧 Currently under development, **relaunch coming soon**. More information will follow when ServerIntel officially reopens.
+> **Founder & Owner**
+
+**ServerIntel** is a **private hosting project** that focuses on Minecraft server technology and related services. Together with my team, we sell and provide **private services** to a select group of customers, rather than operating as a public, open-to-everyone host.
+
+### What ServerIntel is about
+
+- 🖥️ **Private hosting**: dedicated, reliable infrastructure for our customers
+- 🔒 **Private services**: services are offered personally and by arrangement
+- 🎮 **Minecraft focus**: server technology, custom setups and plugins
+- 🤖 **Custom development**: plugins and Discord bots built for specific needs
+- ⚡ **Performance & stability** as the foundation of everything we deliver
+
+### Status
+
+🔧 ServerIntel is currently undergoing development and improvements, with a **relaunch planned soon**. More information will be shared when ServerIntel officially reopens.
 
 ---
 
 ## 📌 Featured Projects
 
-> 🚧 More projects coming soon. Check out my [repositories](https://github.com/3amkkkk?tab=repositories) to see what I'm working on.
+> 🚧 More projects coming soon. Check out my [repositories](https://github.com/3amkkkk?tab=repositories) to see what I'm currently working on.
 
 ---
 
@@ -122,7 +141,5 @@ I enjoy solving problems, building complete systems and constantly sharpening my
 <br/>
 
 ⭐ If you find my projects useful, consider starring my repositories.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=120&section=footer" alt="Footer" />
 
 </div>
