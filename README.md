@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=240&section=header&text=3amkkkk&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Minecraft%20%26%20Java%20Developer&descSize=22&descAlignY=60&animation=fadeIn" alt="Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:b8860b&height=400&section=header&text=3amkkkk&fontSize=90&fontColor=ffffff&fontAlignY=38&desc=Minecraft%20%26%20Java%20Developer&descSize=30&descColor=f5c542&descAlignY=60&animation=twinkling" alt="Banner" />
 
 <a href="https://github.com/3amkkkk">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=520&lines=Building+Minecraft+plugins+%E2%9A%A1;Writing+clean+Java+%E2%98%95;Founder+of+ServerIntel+%F0%9F%9A%80" alt="Typing SVG" />
