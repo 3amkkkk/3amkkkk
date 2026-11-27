@@ -1,142 +1,128 @@
-# 👋 Hi, I'm 3amkkkk
+<div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving\&color=0:00c6ff,100:0072ff\&height=250\&section=header\&text=Minecraft%20%7C%20Java%20Developer\&fontSize=40\&fontColor=ffffff\&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=240&section=header&text=3amkkkk&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Minecraft%20%26%20Java%20Developer&descSize=22&descAlignY=60&animation=fadeIn" alt="Banner" />
+
+<a href="https://github.com/3amkkkk">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C6FF&center=true&vCenter=true&width=520&lines=Building+Minecraft+plugins+%E2%9A%A1;Writing+clean+Java+%E2%98%95;Founder+of+ServerIntel+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=3amkkkk&color=0072ff&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/3amkkkk?style=flat-square&color=00c6ff&label=FOLLOWERS)
+
+</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Minecraft & Java Developer** focused on building reliable, efficient, and scalable software.
+I'm a **Minecraft & Java developer** who builds reliable, efficient and scalable software. My main focus is **Minecraft server development**: plugins, backend systems and custom server solutions, designed for performance and long-term maintainability.
 
-My primary focus is **Minecraft server development and Java**, where I design and develop plugins, backend systems, and custom server solutions. I enjoy taking an idea and turning it into a complete, well-structured system that is built with performance and long-term maintainability in mind.
+I enjoy solving problems, building complete systems and constantly sharpening my skills.
 
-I develop because I enjoy **solving problems, building systems, and continuously improving my technical skills**. Development allows me to combine creativity with logical thinking and create solutions that can be used in real-world environments.
-
-### What I care about
-
-* ⚡ **Performance** — Writing efficient code and optimizing resource usage
-* 🧹 **Clean Code** — Keeping projects structured, readable, and maintainable
-* 🔧 **Reliability** — Building stable software that works consistently
-* ⚙️ **Flexibility** — Creating configurable systems that can adapt to different environments
-* 📈 **Scalability** — Designing software with future growth in mind
-* 🔒 **Quality** — Paying attention to both functionality and implementation
+<table>
+  <tr>
+    <td align="center" width="33%">⚡<br/><b>Performance</b><br/><sub>Efficient code, lean resource usage</sub></td>
+    <td align="center" width="33%">🧹<br/><b>Clean Code</b><br/><sub>Structured, readable, maintainable</sub></td>
+    <td align="center" width="33%">🔧<br/><b>Reliability</b><br/><sub>Stable software that just works</sub></td>
+  </tr>
+  <tr>
+    <td align="center">⚙️<br/><b>Flexibility</b><br/><sub>Configurable for any environment</sub></td>
+    <td align="center">📈<br/><b>Scalability</b><br/><sub>Built with future growth in mind</sub></td>
+    <td align="center">🔒<br/><b>Quality</b><br/><sub>Function and implementation both matter</sub></td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,maven,intellij,git,github,html,css,js,py&theme=dark" alt="Tech stack" />
 
-### Minecraft Development
+<br/><br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Paper-222222?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Spigot-ED8B00?style=for-the-badge" />
-</p>
+![Paper](https://img.shields.io/badge/Paper-222222?style=for-the-badge&logo=papermc&logoColor=white)
+![Spigot](https://img.shields.io/badge/Spigot-ED8B00?style=for-the-badge)
+![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white)
 
-### Tools & Workflow
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
-</p>
+</div>
 
 ---
 
 ## 🚀 What I Build
 
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
 ### 🎮 Minecraft Plugins
+- 💰 Economy & progression systems
+- 🧩 Custom gameplay mechanics
+- 🎯 Mini-games & interactive systems
+- 🛡️ Administration & moderation tools
+- 🔐 Permissions & command systems
+- ⚙️ Configuration-driven features
+- 📊 Server utilities & management
 
-I primarily develop software for Minecraft servers, with a focus on custom functionality and server infrastructure.
-
-My work includes:
-
-* 💰 Economy and progression systems
-* 🧩 Custom gameplay mechanics
-* 🎯 Mini-games and interactive systems
-* 🛡️ Administration and moderation tools
-* 🔐 Permissions and command systems
-* ⚙️ Configuration-driven features
-* 📊 Server utilities and management systems
-* ⚡ Performance-focused server solutions
+  </td>
+  <td valign="top" width="50%">
 
 ### ☕ Java Development
-
-Java is my primary programming language and the foundation of most of my development work.
-
-I use Java for:
-
-* Object-Oriented Programming
-* Backend systems
-* Minecraft plugins
-* Utility libraries
-* API integrations
-* Modular applications
-* Performance optimization
-* Scalable software architecture
+- Object-oriented programming
+- Backend systems
+- Utility libraries
+- API integrations
+- Modular applications
+- Performance optimization
+- Scalable architecture
 
 ### 🌐 Web Development
+- **HTML**: structure
+- **CSS**: layout & design
+- **JavaScript**: interaction
 
-I also work with web technologies when a project requires a website, dashboard, interface, or supporting web application.
-
-I use:
-
-* **HTML** for structure
-* **CSS** for layout and design
-* **JavaScript** for functionality and interaction
+  </td>
+  </tr>
+</table>
 
 ---
 
 ## 🏢 ServerIntel
 
-### Founder & Owner
-
-I'm the **founder and owner of ServerIntel**, a project focused on Minecraft server technology and related services.
-
-ServerIntel is currently undergoing development and improvements, with a **relaunch planned soon**.
-
-More information will be available when ServerIntel officially reopens.
+> **Founder & Owner**: a project focused on Minecraft server technology and related services.
+>
+> 🔧 Currently under development, **relaunch coming soon**. More information will follow when ServerIntel officially reopens.
 
 ---
 
 ## 📌 Featured Projects
 
-> 🚧 More projects coming soon.
-
-I'm continuously working on new projects, improving existing systems, and exploring new technologies.
-
-Check out my repositories to see what I'm currently developing.
+> 🚧 More projects coming soon. Check out my [repositories](https://github.com/3amkkkk?tab=repositories) to see what I'm working on.
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=3amkkkk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3amkkkk&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=3amkkkk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3amkkkk&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
 
 ---
 
-## 💡 Developer Philosophy
+<div align="center">
 
-> **"Build with purpose. Write clean code. Keep improving."**
+### 💡 *"Build with purpose. Write clean code. Keep improving."*
 
----
+<br/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0072ff,100:00c6ff\&height=120\&section=footer)
+⭐ If you find my projects useful, consider starring my repositories.
 
-<p align="center">
-  ⭐ If you find my projects useful, consider starring my repositories.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=120&section=footer" alt="Footer" />
+
+</div>
